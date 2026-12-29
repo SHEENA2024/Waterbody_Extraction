@@ -1,0 +1,4 @@
+Method,Threshold,Overall Accuracy,Water Precision,Water Recall,Water F1 Score,Water Coverage (%)
+NDWI,0.1,0.9372,0.9945,0.8726,0.9296,92.39
+MNDWI,0.1,0.9353,0.9788,0.8829,0.9284,93.52
+Random Forest,Not applicable,0.9542,0.9644,0.9381,0.9511,95.76
