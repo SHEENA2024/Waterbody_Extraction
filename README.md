@@ -54,7 +54,7 @@ flowchart TB
     end
 
     S2 --> Acquire
-    JRC -. "reference/context" .-> NB
+    JRC -.->|reference or context| NB
     Labels --> Train
 
     subgraph Assets["Project artifacts"]
